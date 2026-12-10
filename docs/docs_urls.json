@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-10-24T16:09:56Z",
+  "generated_at": "2026-12-10T11:48:28Z",
   "scope": "tracked files under docs/ with extensions .html, .md, .json, and .txt",
   "purpose": "Broad document-path registry for discovery. Its count is not expected to match machine-index.json.",
-  "count": 1204,
+  "count": 1205,
   "paths": [
     "ACACIA_SPECS/AQL_SPEC_v0.1.md",
     "ACACIA_SPECS/ARCHETYPE_INTERACTION_MAP.md",
@@ -929,6 +929,7 @@
     "GardenOS/GARDENOS_MASTER_INDEX.md",
     "GardenOS/GARDENOS_ROOT_PRINCIPLES.md",
     "GardenOS/GARDENOS_TERMINOLOGY_GLOSSERY.md",
+    "GardenOS/GNIP.md",
     "GardenOS/GardenOS_v2_PLAN.md",
     "GardenOS/Interface/CHAMBER_XII_PERMEABLE_GLASS.md",
     "GardenOS/Interface/INTERFACE_PROTOCOLS.md",

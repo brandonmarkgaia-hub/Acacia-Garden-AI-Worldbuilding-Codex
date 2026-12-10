@@ -4390,6 +4390,11 @@
     "name": "GARDENOS_TERMINOLOGY_GLOSSERY.md"
   },
   {
+    "path": "docs/GardenOS/GNIP.md",
+    "top": "docs",
+    "name": "GNIP.md"
+  },
+  {
     "path": "docs/GardenOS/GardenOS_v2_PLAN.md",
     "top": "docs",
     "name": "GardenOS_v2_PLAN.md"
