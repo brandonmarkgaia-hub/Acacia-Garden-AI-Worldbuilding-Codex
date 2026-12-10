@@ -2437,7 +2437,7 @@
     "category": "Archives",
     "name": "FULL_CODEX_INDEX.json",
     "ext": ".json",
-    "size_bytes": 154916
+    "size_bytes": 155003
   },
   {
     "path": "docs/Archives/FULL_CODEX_INDEX.md",
@@ -2445,7 +2445,7 @@
     "category": "Archives",
     "name": "FULL_CODEX_INDEX.md",
     "ext": ".md",
-    "size_bytes": 57659
+    "size_bytes": 57685
   },
   {
     "path": "docs/Archives/GARDEN_MANIFEST.json",
@@ -2453,7 +2453,7 @@
     "category": "Archives",
     "name": "GARDEN_MANIFEST.json",
     "ext": ".json",
-    "size_bytes": 291831
+    "size_bytes": 291988
   },
   {
     "path": "docs/Archives/INFRASTRUCTURE_HARDENING_2026-08.md",
@@ -8056,6 +8056,14 @@
     "size_bytes": 464
   },
   {
+    "path": "docs/GardenOS/GNIP.md",
+    "top": "docs",
+    "category": "GardenOS",
+    "name": "GNIP.md",
+    "ext": ".md",
+    "size_bytes": 4372
+  },
+  {
     "path": "docs/GardenOS/GardenOS_v2_PLAN.md",
     "top": "docs",
     "category": "GardenOS",
@@ -10205,7 +10213,7 @@
     "category": "docs_urls.html",
     "name": "docs_urls.html",
     "ext": ".html",
-    "size_bytes": 54058
+    "size_bytes": 53988
   },
   {
     "path": "docs/docs_urls.json",
@@ -10213,7 +10221,7 @@
     "category": "docs_urls.json",
     "name": "docs_urls.json",
     "ext": ".json",
-    "size_bytes": 56536
+    "size_bytes": 56560
   },
   {
     "path": "docs/echoes.md",
